@@ -1,8 +1,4 @@
-# Seminar Paper and Code
-
-This repository contains the seminar paper and implementation code for the **Data Collection and Processing on Sustainable and Healthy Food** project.
-
-The project focuses on collecting, cleaning, and processing food-related data to support analysis in the context of sustainability and healthy eating.
+Python data pipeline and statistical analysis of sustainable and healthy food behavior using Pandas, SciPy and Seaborn to examine BMI, age, motivation and correlations.
 
 ## Repository Contents
 
